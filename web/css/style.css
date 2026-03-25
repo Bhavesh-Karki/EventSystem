@@ -1,0 +1,222 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 08-Feb-2026, 10:03:22 pm
+    Author     : Priyanka
+*/
+
+/* Color Theme: #F6F0D7 #C5D89D #9CAB84 #89986D */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #F6F0D7;
+    color: #89986D;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #89986D;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: #F6F0D7;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: #C5D89D;
+}
+
+.navbar .brand {
+    font-size: 22px;
+    font-weight: 800;
+    color: #F6F0D7;
+    text-decoration: none;
+    margin: 0;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(137,152,109,0.15);
+}
+
+.container h2 {
+    color: #89986D;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 26px;
+}
+
+/* FORMS */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #89986D;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #C5D89D;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #F6F0D7;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #89986D;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 10px 28px;
+    background-color: #9CAB84;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #89986D;
+}
+
+.btn-danger {
+    background-color: #c0392b;
+}
+
+.btn-danger:hover {
+    background-color: #96281b;
+}
+
+.btn-small {
+    padding: 6px 16px;
+    font-size: 13px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background-color: #89986D;
+    color: #F6F0D7;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #C5D89D;
+    color: #555;
+}
+
+table tr:hover {
+    background-color: #f0eed0;
+}
+
+/* MESSAGES */
+.msg-success {
+    background: #C5D89D;
+    color: #3a5a1a;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.msg-error {
+    background: #f5c6cb;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* HOME PAGE */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #89986D;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #9CAB84;
+    margin-bottom: 35px;
+}
+
+.hero .btn {
+    margin: 8px;
+    padding: 14px 36px;
+    font-size: 16px;
+}
+
+/* Center form */
+.form-box {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* Seats badge */
+.seats-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.seats-available {
+    background: #C5D89D;
+    color: #3a5a1a;
+}
+
+.seats-full {
+    background: #f5c6cb;
+    color: #721c24;
+}
